@@ -1,0 +1,14 @@
+---
+layout: default
+title: posts
+---
+<section class="post-list">
+  <h2 class="section-title">latest</h2>
+  {% for post in site.posts %}
+  <a class="post-card" href="{{ post.url | relative_url }}">
+    <span class="meta">{{ post.date | date: "%b %-d, %Y" | downcase }}{% if post.kicker %} · <span class="kicker">{{ post.kicker }}</span>{% endif %}</span>
+    <span class="card-title">{{ post.title }}</span>
+    {% if post.description %}<span class="card-desc">{{ post.description }}</span>{% endif %}
+  </a>
+  {% endfor %}
+</section>

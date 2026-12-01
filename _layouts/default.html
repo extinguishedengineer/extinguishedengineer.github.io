@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% seo %}
+  {% feed_meta %}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="The Extinguished Engineer, home">
+        <img class="brand-mascot" src="{{ '/assets/img/mascot.svg' | relative_url }}" alt="" width="64" height="100">
+        <span class="brand-text">
+          <span class="brand-the">THE</span>
+          <span class="brand-name">EXTINGUISHED<br>ENGINEER<span class="ember">.</span></span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="{{ '/' | relative_url }}">posts</a>
+        <a href="{{ '/shorts/' | relative_url }}">shorts</a>
+        <a href="{{ '/about/' | relative_url }}">about</a>
+      </nav>
+    </div>
+    <p class="wrap tagline">{{ site.tagline }}</p>
+  </header>
+
+  <main class="wrap">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="sign"><span class="dot" aria-hidden="true"></span>EMERGENCY ENGINEER ONLY · ALARM WILL SOUND</div>
+      <pre class="agents" aria-hidden="true"><span class="ok">$</span> agent-07  find root cause  <span class="ok">[it was DNS]</span>
+<span class="ok">$</span> agent-08  draft roadmap    <span class="dim">[running · hour 31]</span>
+<span class="ok">$</span> agent-04  migrate framework <span class="ember">[reverted]</span></pre>
+      <p class="footer-links">
+        <a href="{{ site.youtube }}">youtube</a> ·
+        <a href="{{ '/feed.xml' | relative_url }}">rss</a> ·
+        © {{ 'now' | date: '%Y' }} the extinguished engineer
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

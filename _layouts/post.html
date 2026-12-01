@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<article class="post">
+  <p class="meta">{{ page.date | date: "%b %-d, %Y" | downcase }}{% if page.kicker %} · <span class="kicker">{{ page.kicker }}</span>{% endif %}</p>
+  <h1 class="post-title">{{ page.title }}</h1>
+  {% if page.youtube_id %}
+  <div class="short-embed">
+    <iframe src="https://www.youtube.com/embed/{{ page.youtube_id }}" title="{{ page.title }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  {% endif %}
+  <div class="post-body">
+    {{ content }}
+  </div>
+  <p class="post-end"><a href="{{ '/' | relative_url }}">← back to posts</a></p>
+</article>

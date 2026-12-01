@@ -1,0 +1,22 @@
+title: The Extinguished Engineer
+description: works as much as needed. not more.
+tagline: works as much as needed. not more.
+url: "https://extinguishedengineer.github.io"
+baseurl: ""
+author: The Extinguished Engineer
+lang: en
+permalink: /:year/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+youtube: https://www.youtube.com/@extinguishedengineer
+social:
+  name: The Extinguished Engineer
+  links:
+    - https://www.youtube.com/@extinguishedengineer
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+exclude:
+  - README.md

@@ -1,0 +1,21 @@
+---
+layout: default
+title: shorts
+permalink: /shorts/
+description: Workplace hacks, delivered by a burnt-out match.
+---
+<h2 class="section-title">shorts</h2>
+<p class="lede">workplace hacks, delivered by a burnt-out match. new ones when i feel like it.</p>
+<div class="shorts-grid">
+  {% assign shorts = "dWBovbOrARQ|#91 the decoy hand;miOUZzF71yM|#19 the dark mode;yDCg9F7bJXo|#26 the non-committal crab;HI2BJw9X8ng|#82 join meetings 2 minutes late;9itFM_YO4uU|#45 walk fast" | split: ";" %}
+  {% for s in shorts %}
+  {% assign parts = s | split: "|" %}
+  <figure class="short">
+    <div class="short-embed">
+      <iframe src="https://www.youtube.com/embed/{{ parts[0] }}" title="workplace hack {{ parts[1] }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <figcaption>workplace hack {{ parts[1] }}</figcaption>
+  </figure>
+  {% endfor %}
+</div>
+<p class="more"><a href="{{ site.youtube }}">all shorts on youtube →</a></p>
